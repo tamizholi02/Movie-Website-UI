@@ -1,0 +1,148 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0d0d0d;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    background: #111;
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #00b3ff;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.navbar li {
+    cursor: pointer;
+    opacity: 0.7;
+    transition: 0.3s;
+}
+
+.navbar li:hover {
+    opacity: 1;
+    color: aqua;
+}
+
+
+.hero {
+    height: 70vh;
+    background: url("assets/girl.webp") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    padding-left: 50px;
+}
+
+.hero-text h2 {
+    font-size: 45px;
+}
+
+.hero-text p {
+    margin: 10px 0 20px;
+    width: 350px;
+    opacity: 0.8;
+}
+
+.btn, .btn-secondary {
+    padding: 12px 25px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    margin-right: 10px;
+    border-radius: 5px;
+}
+
+.btn {
+    background: #00b3ff;
+    color: #fff;
+}
+
+.btn-secondary {
+    background: #333;
+    color: #fff;
+}
+
+
+.movie-row {
+    margin: 30px 0;
+    padding: 0 50px;
+}
+
+.movie-row h3 {
+    margin-bottom: 15px;
+}
+
+.slider {
+    display: flex;
+    overflow-x: auto;
+    gap: 15px;
+    padding-bottom: 10px;
+    scroll-behavior: smooth;
+}
+
+.slider img {
+    width: 180px;
+    height: 260px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.slider img:hover {
+    transform: scale(1.08);
+}
+.btn:hover {
+    background: #0095d9;
+}
+
+.btn-secondary:hover {
+    background: #555;
+}
+
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 15px 20px;
+    }
+
+    .navbar ul {
+        display: none; /* or convert to hamburger menu */
+    }
+
+    .hero {
+        padding-left: 20px;
+        height: 50vh;
+    }
+
+    .hero-text h2 {
+        font-size: 32px;
+    }
+
+    .slider img {
+        width: 140px;
+        height: 200px;
+    }
+}
+
+
